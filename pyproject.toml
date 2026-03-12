@@ -1,0 +1,18 @@
+[project]
+name = "alex-karp-agentex-avatar"
+version = "0.1.0"
+description = "A sync Agentex agent with an Alex Karp-inspired executive persona."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agentex-sdk",
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = false
